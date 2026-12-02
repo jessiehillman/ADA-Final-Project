@@ -153,7 +153,7 @@ Complete case analysis may introduce selection bias if participants with missing
 
 # Citations
 
-Centers for Disease Control and Prevention. (2024). 2023 Youth Risk Behavior Survey data [Data set]. U.S. Department of Health and Human Services. https://www.cdc.gov/yrbs/data/index.html
+Centers for Disease Control and Prevention. (2024). Data and documentation: Youth Risk Behavior Surveillance System (YRBSS). https://www.cdc.gov/yrbs/data/index.html 
 
 ## Author
 
