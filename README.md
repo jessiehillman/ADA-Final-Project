@@ -91,8 +91,8 @@ Responses of never, rarely, or sometimes to the current mental health question a
 
 - Summarizes the demographics of the total sample in the analysis.
 - Reports frequencies and survey-weighted percentages for relevant variables (age, sex, grade level, race/ethnicity, sleep duration, and current mental health).
-- Shows distribution of participant characteristics.
-- Generates descriptive tables and figures.
+- Shows distribution of participant demographics
+- Creates tables and figures for descriptive information.
 
 ### 5. Bivariate Analysis
 
@@ -112,7 +112,7 @@ Survey-weighted binary logistic regression models are used for the two primary r
 ### 7. Model Assumptions and Diagnostics
 
 - Tests the assumption of multicollinearity for the independent variables.
-- Examines sample sizes across predictor and outcome categories.
+- Reports the sample sizes for predictor and outcome categories.
 - Accounts for clustering and the lack of independence in the complex survey design.
 - Evaluates missing data and reports the final sample size
 - Acknowledges limitations during interpretation of the regression results.
@@ -130,12 +130,12 @@ The tables and figures created in analysis summarize the study population and st
 
 ## How to Run
 
-1. . Open the R Markdown analysis file in RStudio.
+1. Open a R Markdown file in RStudio.
 2. Install any required R packages.
-3. Download the original 2023 national YRBS dataset from the CDC website.
-4. Ensure the dataset is saved in the correct folder for project files and that the file path in code matches where it is located.
-5. Run the R Markdown code chunks in order, beginning with loading and importing packages and data needed.
-6. Knit the R Markdown file to generate the complete analysis report with necessary results and figures.
+3. Download the national 2023 YRBSS dataset from the CDC website.
+4. Make sure the dataset is saved in the correct folder for project files and that the file path in code matches where it is located.
+5. Run the R Markdown code chunks in order and start with loading packages and data needed.
+6. Knit the R Markdown file for the complete analysis report with necessary results and figures.
 
 ## Reproducibility
 
