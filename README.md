@@ -18,7 +18,7 @@ This observational, cross-sectional plans for the complex survey design of the Y
 | `ADA FInal Project README.Rmd` | R Markdown file containing data cleaning, variable recoding, descriptive statistics, statistical analysis, tables, and figures |
 | `ADA README Final.md` | Markdown version of the final project analysis |
 | `yrbs2023.sav` | Original 2023 national YRBS dataset in SPSS format |
-| `figures` | Figures and graphs generated from the analysis |
+| `YRBSS Final Analysis` | Figures and graphs generated from the analysis |
 | `README.md` | Project description, data source, analytical methods, and reproducibility instructions |
 
 ## Data Source
